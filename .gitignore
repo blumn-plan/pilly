@@ -1,0 +1,16 @@
+# 빌드 입력용 원본 데이터 (배포에 불필요)
+scripts/raw/
+
+# OS·에디터
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Node (혹시 추후 사용 시)
+node_modules/
+
+# 임시
+*.tmp
+*.bak
